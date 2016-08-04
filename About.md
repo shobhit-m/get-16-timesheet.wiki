@@ -1,0 +1,1 @@
+A **timesheet (or time sheet)** is a technique for recording the measure of a worker's chance spent on every job. Customarily a sheet of paper with the information arranged in tabular format, a timesheet is currently often a computerised archive or spreadsheet.
