@@ -4,4 +4,4 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Quick Links
 
-1. About
+1. [About](https://github.com/gbohra/get-16-timesheet/wiki/About)
