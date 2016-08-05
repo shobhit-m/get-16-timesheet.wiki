@@ -3,7 +3,7 @@ Social login, otherwise called social sign-in, is a type of single sign-on utili
 In social login, there is login through google+, facebook, twitter, github, linkedin, openid, yahoo etc. The app will utilize at least one of the login mechanism (preferably google+).  
 
 # Custom Login
-In Addition to social login, app will also provide custom login feature.  
+In Addition to social login, app will also provide custom login feature, i.e, there will be a form for user's personal info, and then using this info, user can login the app.  
 
 # Association (optional)
 App will provide a feature to associate custom login-id with a google account.
